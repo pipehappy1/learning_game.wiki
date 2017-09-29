@@ -2,5 +2,6 @@ Welcome to the learning_game wiki!
 
 Week 2 leadborad:
 
-DongTao: 2866
-DuanJiaQi: 145531
+1. DongTao: 2866
+1. DuanJiaQi: 145531
+
